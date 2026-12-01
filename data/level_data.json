@@ -290,23 +290,23 @@
         "legacy": false
     },
     {
-        "name": "blazeit",
-        "position": 59,
+        "name": "nervhell",
+        "position": 58,
         "legacy": false
     },
     {
+        "name": "blazeit",
         "position": 60,
-        "name": "nomad",
         "legacy": false
     },
     {
         "position": 61,
-        "name": "poocubed",
+        "name": "nomad",
         "legacy": false
     },
     {
-        "name": "nervhell",
         "position": 62,
+        "name": "poocubed",
         "legacy": false
     },
     {
