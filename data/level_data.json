@@ -6271,11 +6271,6 @@
     },
     {
         "position": 1255,
-        "name": "tuapeka",
-        "legacy": false
-    },
-    {
-        "position": 1255,
         "name": "story 2",
         "legacy": false
     },
@@ -6295,238 +6290,243 @@
         "legacy": false
     },
     {
-        "position": 1260,
+        "position": 1259,
         "name": "paranoid",
         "legacy": false
     },
     {
-        "position": 1261,
+        "position": 1260,
         "name": "the drip trip",
         "legacy": false
     },
     {
         "name": "saitama 2000",
-        "position": 1262,
+        "position": 1261,
         "legacy": false
     },
     {
-        "position": 1263,
+        "position": 1262,
         "name": "once again",
         "legacy": false
     },
     {
         "name": "brave",
-        "position": 1264,
+        "position": 1263,
         "legacy": false
     },
     {
-        "position": 1265,
+        "position": 1264,
         "name": "mandragora",
         "legacy": false
     },
     {
-        "position": 1266,
+        "position": 1265,
         "name": "hurricane",
         "legacy": false
     },
     {
         "name": "shiny deoxys",
-        "position": 1267,
+        "position": 1266,
         "legacy": false
     },
     {
-        "position": 1268,
+        "position": 1267,
         "name": "fair morning",
         "legacy": false
     },
     {
-        "position": 1269,
+        "position": 1268,
         "name": "fexty",
         "legacy": false
     },
     {
-        "position": 1270,
+        "position": 1269,
         "name": "falling up",
         "legacy": false
     },
     {
-        "position": 1271,
+        "position": 1270,
         "name": "yippee",
         "legacy": false
     },
     {
-        "position": 1273,
+        "position": 1272,
         "name": "subversive",
         "legacy": false
     },
     {
-        "position": 1273,
+        "position": 1272,
         "name": "retention",
         "legacy": false
     },
     {
-        "position": 1274,
+        "position": 1273,
         "name": "ii hot ii",
         "legacy": false
     },
     {
-        "position": 1275,
+        "position": 1274,
         "name": "marlboro reds",
         "legacy": false
     },
     {
-        "position": 1276,
+        "position": 1275,
         "name": "gentlemens clique (2p)",
         "legacy": false
     },
     {
-        "position": 1277,
+        "position": 1276,
         "name": "violently x",
         "legacy": false
     },
     {
-        "position": 1278,
+        "position": 1277,
         "name": "luma",
         "legacy": false
     },
     {
-        "position": 1279,
+        "position": 1278,
         "name": "steel terrors",
         "legacy": false
     },
     {
-        "position": 1280,
+        "position": 1279,
         "name": "quadratic function",
         "legacy": false
     },
     {
-        "position": 1281,
+        "position": 1280,
         "name": "the man with no eyes",
         "legacy": false
     },
     {
         "name": "r o s e",
-        "position": 1282,
+        "position": 1281,
         "legacy": false
     },
     {
-        "position": 1284,
+        "position": 1283,
         "name": "the rainbow switch",
         "legacy": false
     },
     {
-        "position": 1285,
+        "position": 1284,
         "name": "in circles",
         "legacy": false
     },
     {
-        "position": 1285,
+        "position": 1284,
         "name": "smash",
         "legacy": false
     },
     {
-        "position": 1286,
+        "position": 1285,
         "name": "la43",
         "legacy": false
     },
     {
-        "position": 1287,
+        "position": 1286,
         "name": "stand in the snow",
         "legacy": false
     },
     {
-        "position": 1288,
+        "position": 1287,
         "name": "squelch",
         "legacy": false
     },
     {
-        "position": 1289,
+        "position": 1288,
         "name": "extreme memory mix",
         "legacy": false
     },
     {
-        "position": 1290,
+        "position": 1289,
         "name": "cyberstorm",
         "legacy": false
     },
     {
         "name": "ichor",
-        "position": 1291,
+        "position": 1290,
         "legacy": false
     },
     {
-        "position": 1292,
+        "position": 1291,
         "name": "vanish",
         "legacy": false
     },
     {
         "name": "soap",
-        "position": 1294,
+        "position": 1293,
         "legacy": false
     },
     {
-        "position": 1295,
+        "position": 1294,
         "name": "cloudscape",
         "legacy": false
     },
     {
-        "position": 1295,
+        "position": 1294,
         "name": "aurorae",
         "legacy": false
     },
     {
-        "position": 1296,
+        "position": 1295,
         "name": "m a n i x",
         "legacy": false
     },
     {
-        "position": 1297,
+        "position": 1296,
         "name": "acrozis",
         "legacy": false
     },
     {
         "name": "ijx",
-        "position": 1298,
+        "position": 1297,
         "legacy": false
     },
     {
         "name": "codename finale",
-        "position": 1299,
+        "position": 1298,
         "legacy": false
     },
     {
-        "position": 1300,
+        "position": 1299,
         "name": "dismay (ewop)",
         "legacy": false
     },
     {
-        "position": 1301,
+        "position": 1300,
         "name": "gaming 35",
         "legacy": false
     },
     {
-        "position": 1302,
+        "position": 1301,
         "name": "nacreous snowmelt",
         "legacy": false
     },
     {
-        "position": 1303,
+        "position": 1302,
         "name": "kub",
         "legacy": false
     },
     {
-        "position": 1304,
+        "position": 1303,
         "name": "generic glow level",
         "legacy": false
     },
     {
-        "position": 1305,
+        "position": 1304,
         "name": "headlock",
         "legacy": false
     },
     {
-        "position": 1306,
+        "position": 1305,
         "name": "psychotic",
+        "legacy": false
+    },
+    {
+        "position": 1307,
+        "name": "tuapeka",
         "legacy": false
     },
     {
